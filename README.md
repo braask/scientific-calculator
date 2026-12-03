@@ -4,25 +4,33 @@ A scientific calculator for Windows, written in C# with Windows Forms and .NET 8
 
 Author: Eeric Brask
 
-<!-- Screenshot: add an image of the calculator window here, for example:
 ![Scientific calculator](screenshot.png)
--->
 
 ## Features
 
 - Digits `0`–`9`, decimal point, and parentheses
-- Arithmetic: `+`, `-`, `*`, `/`
-- Powers: `^`, `^2`, and `10^`
-- Roots: square root (`sqrt`) and nth root (`root(x, y)`)
-- Reciprocal (`1/x`), absolute value (`abs`), and factorial (`!`)
-- Remainder (`mod(x, y)`)
-- Trigonometry: `sin`, `cos`, `tan`
+- Arithmetic: `+`, `-`, `x` (multiplication), and `÷`
+- Powers: `x^2` and `^`
+- nth root (`y√x` inserts `root(x, y)`)
+- Absolute value (`|x|`) and factorial (`n!`)
+- Remainder (`mod` inserts `mod(x, y)`)
+- Scientific notation (`exp` inserts `.e`)
+- Trigonometry: `sin(x)`, `cos(x)`, and `tan(x)`
 - Logarithms: `log` and `ln`
 - Constants: `pi` and `e`
-- Scientific notation exponent (`.e`)
-- Sign toggle (`+/-`), backspace, and clear
-- History panel: double-click a selection in the history to insert it back into the input
-- Press Enter to evaluate
+- Sign change (`±`), backspace (`⌫`), and clear (`CE`)
+- History panel: double-click selected text to insert it back into the input
+- Press Enter or `=` to evaluate
+
+## Usage
+
+Type an expression in the input box, or click the buttons to insert numbers and functions.
+
+`y√x` and `mod` take two arguments. They insert `root(x, y)` and `mod(x, y)`; replace `x` and `y` with your values, separated by a comma. For example, `root(8, 3)` is the cube root of 8, and `mod(10, 3)` is the remainder when 10 is divided by 3.
+
+Press Enter or `=` to evaluate. `CE` clears the input. `⌫` deletes the character before the cursor.
+
+The expression is added to the history panel on the right. Double-click text there to insert the selected text back into the input.
 
 ## How it works
 
