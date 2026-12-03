@@ -58,3 +58,7 @@ Or open `upp3.1.sln` in Visual Studio and run it from there.
 ## Known limitations
 
 The `Calc()` pre-parser splits `root` and `mod` arguments on the first comma it sees, without considering commas inside a nested first argument. For example, `root(mod(7, 3), 2)` is split in the wrong place.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
